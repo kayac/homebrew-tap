@@ -1,27 +1,27 @@
 class Ecspresso < Formula
   desc 'ecspresso is a deployment tool for Amazon ECS'
-  version '3.0.0'
+  version '3.0.1'
   homepage 'https://github.com/kayac/ecspresso'
 
   on_macos do
     if Hardware::CPU.arm?
-      url 'https://github.com/kayac/ecspresso/releases/download/v3.0.0/ecspresso_3.0.0_darwin_arm64.tar.gz'
-      sha256 '7d47a96cea99c64d6913417bf886ccb704e0d248b0a35ef4ccb1d1930988cfd0'
+      url 'https://github.com/kayac/ecspresso/releases/download/v3.0.1/ecspresso_3.0.1_darwin_arm64.tar.gz'
+      sha256 'aa2d31be1e9d4491a5b19c27fda14ee507cb54475f22f8181fd016eb2678c56c'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/kayac/ecspresso/releases/download/v3.0.0/ecspresso_3.0.0_darwin_amd64.tar.gz'
-      sha256 'fdfb490d3373bb93b7d58c1729f8069dd05c95eab47cf1d261e53c06e4ca8c1e'
+      url 'https://github.com/kayac/ecspresso/releases/download/v3.0.1/ecspresso_3.0.1_darwin_amd64.tar.gz'
+      sha256 '3314bb032ca6cbb83191d293879e786b5f00fbb8def36fbc1481f06899874953'
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url 'https://github.com/kayac/ecspresso/releases/download/v3.0.0/ecspresso_3.0.0_linux_arm64.tar.gz'
-      sha256 'f264358d016768ff05ce9df1ed746533fa224266a81f63c2791bdeca40d94153'
+      url 'https://github.com/kayac/ecspresso/releases/download/v3.0.1/ecspresso_3.0.1_linux_arm64.tar.gz'
+      sha256 '3559d9e03dc6412b550219c2f76144135637000bddda53205aaef03e5de31fa3'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/kayac/ecspresso/releases/download/v3.0.0/ecspresso_3.0.0_linux_amd64.tar.gz'
-      sha256 '7a66f09f72bbd3cb581763a7b22825438137ad8ee56d596321609ee364dd6b42'
+      url 'https://github.com/kayac/ecspresso/releases/download/v3.0.1/ecspresso_3.0.1_linux_amd64.tar.gz'
+      sha256 '7ab90ec65e71e0197d0d54d0f95dd0c6b7a454f8b772cc2b51ff81b1ded59f74'
     end
   end
 
