@@ -58,6 +58,8 @@ Test a specific formula:
 make test/<package-name>.rb
 ```
 
+This copies the formula into a temporary local tap (`kayac/tap-test`) and installs it from there, because Homebrew no longer installs formulae from file paths.
+
 The CI automatically tests all formulas on both Ubuntu and macOS when changes are pushed to the master branch.
 
 ## Automated Maintenance
@@ -73,7 +75,7 @@ This repository uses GitHub Actions for automated maintenance:
 1. Fork this repository
 2. Create a feature branch
 3. Make your changes
-4. Test your changes locally using `make test/<package-name>`
+4. Test your changes locally using `make test/<package-name>.rb`
 5. Submit a pull request
 
 All formulas are automatically tested in CI on both Ubuntu and macOS platforms before merging.
